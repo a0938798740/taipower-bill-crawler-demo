@@ -4,6 +4,10 @@ This repository contains a demonstration of a system I built to automate the col
 
 > **Note on Confidentiality:** The original production version was used within an energy management company and is not public due to a Non-Disclosure Agreement (NDA). This demo focuses on the system's architecture and coding style. All sensitive information (credentials, endpoints, client data) has been removed.
 
+💡 See also: For a cleaner, modularized version of the crawling infrastructure used in my later projects,
+please check out my [Selenium Crawler Engine](https://github.com/a0938798740/Selenium-Crawler-Engine) repository.
+It demonstrates my approach to refactoring legacy code into a maintainable object-oriented architecture.
+
 ## Overview
 
 The goal of this system is to:
